@@ -1,0 +1,4 @@
+{
+  "ignorePatterns": ["next-env.d.ts", ".next/**", "worker/dist/**"],
+  "extends": ["next/core-web-vitals", "next/typescript"]
+}
