@@ -119,3 +119,4 @@ For a step-by-step production checklist, see [docs/deployment.md](/Users/soufian
 ## Legal and compliance note
 
 ClipPilot intentionally does not implement DRM bypassing, paywall bypassing, private-content downloading, or unauthorized downloading of copyrighted videos. Public YouTube URLs are used for metadata preview and official/public embed playback only. Downloadable exports are limited to uploaded files and direct media URLs that the user owns or is authorized to process.
+# trimerTube
